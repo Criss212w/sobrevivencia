@@ -1,0 +1,17 @@
+{
+    "versao":  "1.0.0",
+    "arquivo":  "https://github.com/Criss212w/sobrevivencia/releases/download/v1.0.0/Sobrevivencia-1.0.0.zip",
+    "sha256":  "387a4c973a35cbba739560bffdb676bc051ae8ccfb2d499de1a86d31554f6e62",
+    "tamanho":  208535073,
+    "novidades":  "Primeira versão pelo launcher: gráfico novo (sombras suaves e cores realistas), 10 níveis de gráfico, agachar (C) e deitar (Z), bichos que escutam e enxergam você, e o servidor oficial na lista com Online/Offline.",
+    "publicadaEm":  "2026-12-07T06:02:02Z",
+    "minutosParaFechar":  5,
+    "servidores":  [
+                       {
+                           "nome":  "Servidor oficial",
+                           "endereco":  "187.15.186.140",
+                           "porta":  47777,
+                           "regiao":  "Brasil"
+                       }
+                   ]
+}
